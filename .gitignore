@@ -1,0 +1,13 @@
+# Never publish local secrets or private configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.log
+.DS_Store
+Thumbs.db
+
